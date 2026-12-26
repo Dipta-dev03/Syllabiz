@@ -14,33 +14,9 @@ AI Study Assistant — Helps explain concepts and generate smart study questions
 
 Rule-Based Mode (No AI Required) — Generates practice quizzes offline/without relying on AI APIs.
 
-Getting Started
+Usage
 
-To run this project locally:
-
-Clone the repository
-
-git clone https://github.com/YOUR-USERNAME/syllabiz.git
-cd syllabiz
-
-
-Install dependencies
-
-npm install
-
-
-Set up environment variables (optional)
-If you are using the AI study assistant locally, create a .env.local file in the root directory and add your required API key:
-
-YOUR_API_KEY_NAME=your_api_key_here
-
-
-Start the development server
-
-npm run dev
-
-
-Open the local URL shown in your terminal (usually http://localhost:5173).
+Visit the live demo to get started—no setup required. The live app already has AI features configured, and you can also switch to rule-based quiz generation without AI.
 
 Deployment
 
@@ -48,4 +24,4 @@ This project is deployed on Vercel. Any push to the main branch automatically tr
 
 License
 
-© 2026 Dipta. All rights reserved.
+© 2026 Dipta. All rights reserve
